@@ -13,18 +13,27 @@ const floorToThousand=n=>Math.floor(Number(n||0)/1000)*1000;
 const priceOptions=p=>({transfer:Number(p.price||0),one:floorToThousand(Number(p.price||0)*COEF_MP_1P),three:floorToThousand(Number(p.price||0)*COEF_MP_3P)});
 try{cart=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch{cart={}}
 let phone=""; // se obtiene siempre de la API del vendedor
-function category(desc){
- const t=String(desc||"").trim().toUpperCase();
- if(!t)return "OTROS";
- if(t.startsWith("THE JA"))return "THE JA-JO";
- if(t.startsWith("THE ")){const p=t.split(/\s+/);return p[1]?"THE "+p[1]:"THE"}
- if(t.startsWith("BIL ")||t.startsWith("BILL "))return "BILL";
- if(t.includes("FERRARI")||t.includes("SCUDERIA"))return "FERRARI";
- if(t.includes("CAT EYE"))return "CAT EYE";
- if(t.includes("CAT 5000"))return "CAT 5000";
- if(t.includes("CAT")&&!t.includes("CATCH"))return "CAT EYE";
- return t.split(/\s+/)[0]||"OTROS";
- if (/^[OÓ]PTICOS?\b/.test(t)) return "OPTICOS";
+
+function category(desc) {
+  const t = String(desc || "").trim().toUpperCase();
+
+  if (!t) return "OTROS";
+  if (/^[OÓ]PTICOS?\b/.test(t)) return "OPTICOS";
+
+  if (t.startsWith("THE JA")) return "THE JA-JO";
+
+  if (t.startsWith("THE ")) {
+    const p = t.split(/\s+/);
+    return p[1] ? "THE " + p[1] : "THE";
+  }
+
+  if (t.startsWith("BIL ") || t.startsWith("BILL ")) return "BILL";
+  if (t.includes("FERRARI") || t.includes("SCUDERIA")) return "FERRARI";
+  if (t.includes("CAT EYE")) return "CAT EYE";
+  if (t.includes("CAT 5000")) return "CAT 5000";
+  if (t.includes("CAT") && !t.includes("CATCH")) return "CAT EYE";
+
+  return t.split(/\s+/)[0] || "OTROS";
 }
 
 // Presentación: la fuente conserva su descripción original.
