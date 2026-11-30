@@ -90,7 +90,17 @@ function renderCategories(){
 function render(){
  renderCategories();
  const q=$("search").value.trim().toLowerCase();
- let items=all.filter(p=>(selected==="TODOS"?available(p):p._category===selected)&&(!q||(String(p.description||"")+" "+p.sku).toLowerCase().includes(q)));
+ //let items=all.filter(p=>(selected==="TODOS"?available(p):p._category===selected)&&(!q||(String(p.description||"")+" "+p.sku).toLowerCase().includes(q)));
+ const items = all.filter(p => {
+  const matchesCategory = selected === "TODOS"
+    ? available(p) && p._category !== "OPTICOS"
+    : p._category === selected;
+
+  const matchesSearch = !q ||
+    `${p.description || ""} ${p.sku}`.toLowerCase().includes(q);
+
+  return matchesCategory && matchesSearch;
+});
   // Orden anterior: Ferrari primero, luego SKU nuevos y descripción.
  /*if(selected==="TODOS")items.sort((a,b)=>{
  const fa=a._category==="FERRARI",fb=b._category==="FERRARI";if(fa!==fb)return fa?-1:1;
