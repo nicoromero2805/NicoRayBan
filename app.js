@@ -24,6 +24,7 @@ function category(desc){
  if(t.includes("CAT 5000"))return "CAT 5000";
  if(t.includes("CAT")&&!t.includes("CATCH"))return "CAT EYE";
  return t.split(/\s+/)[0]||"OTROS";
+ if (/^[OÓ]PTICOS?\b/.test(t)) return "OPTICOS";
 }
 
 // Presentación: la fuente conserva su descripción original.
