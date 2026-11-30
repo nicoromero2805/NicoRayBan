@@ -1448,4 +1448,57 @@ IMAGES = {
     "https://drive.google.com/file/d/1EPHylL58WI4Jo-JdlWmMUv7Ab3cZQyYM/view?usp=drive_link",
     "https://drive.google.com/file/d/13iMXK8g7KaZAYNHPnwrr7KTgD9ktURkt/view?usp=drive_link"
 ],
+
+    "100824": [
+        "https://drive.google.com/file/d/1BMyWjddSHBkiKBt-RFkuy6C9M1YqNXwE/view",
+        "https://drive.google.com/file/d/1yzy_Zs3ye_T6sU-onGcqZ8BSY6Ibt1eR/view",
+        "https://drive.google.com/file/d/1Vp55Bp4MQgqbjP0AWSS2TjWZsGiOT_yq/view",
+        "https://drive.google.com/file/d/12aWtzGK-0mlmblQN3HHk6_ztU3hiY53F/view",
+    ],
+    "100825": [
+        "https://drive.google.com/file/d/1NZ5jyIK497mfni6eC1ITBtmL7hmxP7Cc/view",
+        "https://drive.google.com/file/d/14Qi5YMuL-tag22iyGqN9g7-Wx4RL47Pn/view",
+    ],
+    "100826": [
+        "https://drive.google.com/file/d/1oi0q77q8zBrvl4qMgjV_0dUZDxtxFvIa/view",
+        "https://drive.google.com/file/d/1VSaXQSALKoq7V55ozaUaN7WusceVjFaw/view",
+        "https://drive.google.com/file/d/1Ky1hMISA9h8SIsLUFjRf5Iwc8hfmSDsT/view",
+        "https://drive.google.com/file/d/1IME3zukGqHQM0CRRy2zcJJhjlI8nwSxH/view",
+    ],
+    "100900": [
+        "https://drive.google.com/file/d/1V26mt3W2tG8uXMFAWkusAs07Dwia2nEO/view",
+    ],
+    "100901": [
+        "https://drive.google.com/file/d/1YRUQOd8dt9YnsOdU3AC5Q2WRizp7bV9g/view",
+    ],
+    "100902": [
+        "https://drive.google.com/file/d/1uQ0dEYj7LRzr3fg4JA2FZdMv6skq_59w/view",
+    ],
+    "100903": [
+        "https://drive.google.com/file/d/1Ey0gcgW4LWzp9qb0tL0PEjrXk6ZXovCz/view",
+    ],
+    "100904": [
+        "https://drive.google.com/file/d/1Aky_RGhzFc97QTrkD2tz6DJXFiko7MPc/view",
+    ],
+    "100905": [
+        "https://drive.google.com/file/d/1J7mXOLpV9b4UMHGrK_loA0v8W6w7JToF/view",
+    ],
+    "100906": [
+        "https://drive.google.com/file/d/1aJrGJ6fMxEHKEg-zEoLbr5XDV1wITKvm/view",
+    ],
+    "100907": [
+        "https://drive.google.com/file/d/1Xyr4_VOtrhWzG0uHgz7I2O8HITl7liF3/view",
+    ],
+    "100908": [
+        "https://drive.google.com/file/d/1qkHqQpB6alM7mX608too6_WZf4RHSBDH/view",
+    ],
+    "100909": [
+        "https://drive.google.com/file/d/1qJAPpTe8-khPMfyUQObbEX0VzOEVqmHP/view",
+    ],
+    "100910": [
+        "https://drive.google.com/file/d/1tTxbYmLypDXXM8vrVy5x2E6UKWkiK5I0/view",
+    ],
+    "100911": [
+        "https://drive.google.com/file/d/1NBAaH9npQNDL5CgMCeH-E7v7KEE5-V3W/view",
+    ],
 }
